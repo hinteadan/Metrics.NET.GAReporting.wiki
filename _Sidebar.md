@@ -1,1 +1,1 @@
-1. [Welcome To Metrics.NET](https://github.com/etishor/Metrics.NET/wiki/)
+1. [Welcome](https://github.com/hinteadan/Metrics.NET.GAReporting/wiki)
