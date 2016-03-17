@@ -1,1 +1,2 @@
 1. [Welcome to Google Analytics Reporting for Metrics.NET](https://github.com/hinteadan/Metrics.NET.GAReporting/wiki)
+1. [Getting Started](https://github.com/hinteadan/Metrics.NET.GAReporting/wiki/Getting-Started)
