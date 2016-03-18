@@ -1,2 +1,3 @@
 1. [Welcome to Google Analytics Reporting for Metrics.NET](https://github.com/hinteadan/Metrics.NET.GAReporting/wiki)
 1. [Getting Started](https://github.com/hinteadan/Metrics.NET.GAReporting/wiki/Getting-Started)
+    - [Create the Mobile App on Google Analytics](https://github.com/hinteadan/Metrics.NET.GAReporting/wiki/Getting-Started#create-the-mobile-app-on-google-analytics)
