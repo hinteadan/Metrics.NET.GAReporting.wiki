@@ -9,3 +9,19 @@ Before anything else you need to setup the Google Analytics Sandbox for storing 
 
 ## Create the Mobile App on Google Analytics
 
+In the [Google Analytics Admin Interface](https://analytics.google.com/analytics/web/#management/Settings) create _**a new Mobile App Property**_ under one of your accounts _(or create a new Account to group all your metrics from various apps)_.
+
+If you're not familiar with this, check [this guide](https://support.google.com/analytics/answer/2614741?hl=en).
+
+On the new property make sure you change the _**session**_ settings to _**timeout in 1 minute**_.
+
+![Google Analytics Mobile App Session Settings](https://dmiqmq.dm2301.livefilestore.com/y3pDlwIKu3GYBPAMsf89EQQexBz99vNQlZA1TyvGQV6mLdaX73h0szeOVw_3wAIM7iihEFwP37JuodJrGzUcOj5AEz3e6f_Lk9CU6oKLDg7iXqAXNbL5vvEFcB0_xPz2ryVssIZWMTbu-cZaZjSru1oVQ/GoogleMobileAppMetricsSessionSettings.png?psid=1)
+
+Click _**Apply**_ to save your settings and then go to _**Tracking Info -> Tracking Code**_ to see the _**Tracking ID**_ for the property.
+
+You will need this parameter to wire-up the reporter in you application.
+
+![Google Analytics Mobile App Tracking ID](https://dz041a.dm2301.livefilestore.com/y3p_pMivqmAjvozjFAs0VTzgd9oYGhb1YgGs86JxMGJjlrM0frY2NotV6JwIK0_tAqPckWwDJAlTy0JzMqxI3XDlCqSeirn2DO9S6lX2Wf8Wpcj089hOqc5a0zxgnYJZrN7khu3hYD071TFpEUAf9hUGA/GoogleMobileAppMetricsTrackingId.png?psid=1)
+
+
+
