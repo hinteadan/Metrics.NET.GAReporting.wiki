@@ -23,5 +23,18 @@ You will need this parameter to wire-up the reporter in you application.
 
 ![Google Analytics Mobile App Tracking ID](https://dz041a.dm2301.livefilestore.com/y3p_pMivqmAjvozjFAs0VTzgd9oYGhb1YgGs86JxMGJjlrM0frY2NotV6JwIK0_tAqPckWwDJAlTy0JzMqxI3XDlCqSeirn2DO9S6lX2Wf8Wpcj089hOqc5a0zxgnYJZrN7khu3hYD071TFpEUAf9hUGA/GoogleMobileAppMetricsTrackingId.png?psid=1)
 
+## Wire-up the reporter in your app
 
+Before wiring it you must first reference it. Easiest way is to use [NuGet](http://www.nuget.org/). Install the [Google Analytics Reporter for Metrics.NET](https://www.nuget.org/packages/Metrics.Reporters.GoogleAnalytics) package, using the package management UI or from the package management console run:
 
+```powershell
+Install-Package Metrics.Reporters.GoogleAnalytics
+```
+
+Now go to the initialization code in your application, where the [Metrics.NET wiring](https://github.com/etishor/Metrics.NET/wiki/Getting-Started) happens and add the following configuration to the Metrics (_replacing, of course the **"UA-12345678-9"** with the Tracking ID that you previously created_):
+
+```csharp
+using Metrics.Reporters.GoogleAnalytics;
+
+Metric.Config.WithReporting(cfg => cfg.WithGoogleAnalytics("UA-12345678-9"));
+```
