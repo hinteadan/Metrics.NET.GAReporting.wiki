@@ -38,3 +38,16 @@ using Metrics.Reporters.GoogleAnalytics;
 
 Metric.Config.WithReporting(cfg => cfg.WithGoogleAnalytics("UA-12345678-9"));
 ```
+
+## Smoke Test the Data Reporting
+
+Every metric is mapped to a [Google Analytics Event](https://developers.google.com/analytics/devguides/collection/protocol/v1/devguide#event).
+
+So, in order to check that everything works fine, you should go to your Google Analytics Dashboard's Reporting Tab, [Real-Time -> Events section](https://analytics.google.com/analytics/web/#realtime/rt-event).
+
+Also, make sure that you're looking at the mobile app reporting that you just set up (_in case you have multiple Analytics apps or sites_).
+
+If all is well, you should see something like the screenshot below.
+Keep in mind that, by default, the reporter runs at 10 minute intervals, so you should only see the first data coming in after 10 minutes of running your app.
+
+![Google Analytics Reporting Smoke Test Screenshot](https://o2qbsq.dm2301.livefilestore.com/y3p2-j6umtSNioQjYSaXpgJ16jsimltlgo8uAeoCi6Ge6G5X_1YvvhmXn2iVZ1LGXwHz6FEXJUaOZ0YdpoL0BHBytRZkBz9XeE71OKQxE2VaM6f7u3u5yRqhHnaGLPdO6NiWTxIDMyH-G81GEQk6crXkA/gareportingsmoketest.png?psid=1)
