@@ -50,4 +50,4 @@ Also, make sure that you're looking at the mobile app reporting that you just se
 If all is well, you should see something like the screenshot below.
 Keep in mind that, by default, the reporter runs at 10 minute intervals, so you should only see the first data coming in after 10 minutes of running your app.
 
-![Google Analytics Reporting Smoke Test Screenshot](https://o2qbsq.dm2301.livefilestore.com/y3p2-j6umtSNioQjYSaXpgJ16jsimltlgo8uAeoCi6Ge6G5X_1YvvhmXn2iVZ1LGXwHz6FEXJUaOZ0YdpoL0BHBytRZkBz9XeE71OKQxE2VaM6f7u3u5yRqhHnaGLPdO6NiWTxIDMyH-G81GEQk6crXkA/gareportingsmoketest.png?psid=1)
+![Google Analytics Reporting Smoke Test Screenshot](https://o2qbsq.dm2301.livefilestore.com/y3pv7673U0LC6oLA6LbW3w8XD29TnEktllq_eK_q96ePc7El0504G-Bga6nbvrUdhUkae2QuPnB5cGLDaAlJ17vVVz672cClgP53huE-QaO7vFEt2zJ5NAOwGaHGt9fkrkX7Y1Tj8yPjo_FNfoJQXTk6w/gareportingsmoketest.png?psid=1)
