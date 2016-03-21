@@ -1,7 +1,5 @@
 # Welcome to Google Analytics Reporting for [Metrics.NET](https://github.com/recognos/Metrics.NET)
 
-***
-
 ## What is it?
 
 It's a [Metrics.NET Reporter](https://github.com/Recognos/Metrics.NET/blob/master/Src/Metrics/Reporters/MetricsReport.cs) implementation for storing metrics' data in [Google Analytics](http://www.google.ro/analytics/standard/), thus making use of Google's existing, free, and pretty awesome web interface to track, browse, analyze, inspect and diagnose the run-time of your application.
