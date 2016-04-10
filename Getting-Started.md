@@ -15,13 +15,13 @@ If you're not familiar with this, check [this guide](https://support.google.com/
 
 On the new property make sure you change the _**session**_ settings to _**timeout in 1 minute**_.
 
-![Google Analytics Mobile App Session Settings](https://dmiqmq.dm2301.livefilestore.com/y3pDlwIKu3GYBPAMsf89EQQexBz99vNQlZA1TyvGQV6mLdaX73h0szeOVw_3wAIM7iihEFwP37JuodJrGzUcOj5AEz3e6f_Lk9CU6oKLDg7iXqAXNbL5vvEFcB0_xPz2ryVssIZWMTbu-cZaZjSru1oVQ/GoogleMobileAppMetricsSessionSettings.png?psid=1)
+![Google Analytics Mobile App Session Settings](https://raw.githubusercontent.com/hinteadan/Metrics.NET.GAReporting/dev/WikiStuff/pics/GoogleMobileAppMetricsSessionSettings.png)
 
 Click _**Apply**_ to save your settings and then go to _**Tracking Info -> Tracking Code**_ to see the _**Tracking ID**_ for the property.
 
 You will need this parameter to wire-up the reporter in your application.
 
-![Google Analytics Mobile App Tracking ID](https://dz041a.dm2301.livefilestore.com/y3p_pMivqmAjvozjFAs0VTzgd9oYGhb1YgGs86JxMGJjlrM0frY2NotV6JwIK0_tAqPckWwDJAlTy0JzMqxI3XDlCqSeirn2DO9S6lX2Wf8Wpcj089hOqc5a0zxgnYJZrN7khu3hYD071TFpEUAf9hUGA/GoogleMobileAppMetricsTrackingId.png?psid=1)
+![Google Analytics Mobile App Tracking ID](https://raw.githubusercontent.com/hinteadan/Metrics.NET.GAReporting/dev/WikiStuff/pics/GoogleMobileAppMetricsTrackingId.png)
 
 ## Wire-up the reporter in your app
 
@@ -50,4 +50,4 @@ Also, make sure that you're looking at the mobile app reporting that you just se
 If all is well, you should see something like the screenshot below.
 Keep in mind that, by default, the reporter runs at 10 minute intervals, so you should only see the first data coming in after 10 minutes of running your app.
 
-![Google Analytics Reporting Smoke Test Screenshot](https://o2qbsq.dm2301.livefilestore.com/y3pv7673U0LC6oLA6LbW3w8XD29TnEktllq_eK_q96ePc7El0504G-Bga6nbvrUdhUkae2QuPnB5cGLDaAlJ17vVVz672cClgP53huE-QaO7vFEt2zJ5NAOwGaHGt9fkrkX7Y1Tj8yPjo_FNfoJQXTk6w/gareportingsmoketest.png?psid=1)
+![Google Analytics Reporting Smoke Test Screenshot](https://raw.githubusercontent.com/hinteadan/Metrics.NET.GAReporting/dev/WikiStuff/pics/gareportingsmoketest.png)
